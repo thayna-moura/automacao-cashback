@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+venv/
+.venv/
+
+# Build / PyInstaller
+build/
+dist/
+*.spec
+*.exe
+*.dll
+
+# Config local
+config_cashback.json
+
+# IDE / sistema
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+*.tmp
+temp/
+
+# Dados (reais ou fictícios)
+dados_exemplo/
+*.xlsx
+*.XLSX
+*.csv
+*.CSV
